@@ -99,6 +99,13 @@ npm test
 
 The test suite uses local fixtures; no API keys or live downloads are needed. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/sutaniese/vesper-mcp). There you can browse its tools, check the quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![sutaniese/vesper-mcp MCP server](https://glama.ai/mcp/servers/sutaniese/vesper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/sutaniese/vesper-mcp)
+
 ## Status
 
 Server 1.7.3 and setup 3.4.3 are published on npm. This repository is the source of those releases. Issues and pull requests are welcome.
