@@ -1,0 +1,41 @@
+{
+  "name": "@vespermcp/setup",
+  "version": "3.4.3",
+  "description": "Local-first Vesper setup: installs, verifies MCP and safely configures six coding agents; no account required",
+  "bin": {
+    "setup": "wizard.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "wizard.js",
+    "runtime-common.cjs",
+    "client-config.cjs",
+    "README.md"
+  ],
+  "keywords": [
+    "vesper",
+    "mcp",
+    "wizard",
+    "setup",
+    "datasets",
+    "machine-learning",
+    "huggingface",
+    "kaggle",
+    "openml"
+  ],
+  "author": "Vesper Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vesper/mcp-server"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@iarna/toml": "^2.2.5",
+    "jsonc-parser": "^3.3.1"
+  }
+}

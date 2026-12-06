@@ -1,0 +1,14 @@
+polars==1.2.1
+pandas==2.2.0
+numpy==1.26.0
+scikit-learn==1.4.0
+# Optional source/download extras:
+kaggle>=1.6.17
+aiohttp>=3.9.0
+aiofiles>=24.1.0
+datasets>=2.20,<4
+webdataset>=0.2.86
+# Optional for secure key storage (preferred over file fallback):
+# keyring>=24.0.0
+# Compatible with the NumPy 1.x quality stack.
+pyarrow>=15,<20

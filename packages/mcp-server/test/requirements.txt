@@ -1,0 +1,4 @@
+# Development-only fixtures. Product setup installs only Polars.
+polars==1.2.1
+datasets>=2.20,<4
+pyarrow>=15,<20

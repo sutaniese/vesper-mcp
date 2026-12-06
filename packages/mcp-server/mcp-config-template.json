@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "vesper": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "-p",
+                "@vespermcp/mcp-server@latest",
+                "vespermcp"
+            ],
+            "env": {
+                "VESPER_API_KEY": "your-key-from-getvesper.dev",
+                "VESPER_API_URL": "https://getvesper.dev"
+            }
+        }
+    }
+}
